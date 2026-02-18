@@ -1,0 +1,18 @@
+﻿node.exe : PASS src/Inheritance.test.ts
+строка:1 знак:1
++ & "C:\Program Files\nodejs/node.exe" "C:\Program Files\nodejs/node_mo ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (PASS src/Inheritance.test.ts:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  Наследование
+    √ Конструктор класса Person (3 ms)
+    √ Конструктор класса Student (1 ms)
+    √ Данные ответа getData класса Person соответствуют полученным в конструктор класса (1 ms)
+    √ Формат ответа getData класса Student соответствует IStudentData (1 ms)
+
+Test Suites: 1 passed, 1 total
+Tests:       4 passed, 4 total
+Snapshots:   0 total
+Time:        4.63 s
+Ran all test suites.
